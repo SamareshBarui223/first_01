@@ -35,8 +35,33 @@ app
 })
 
 .delete((req, res)=>{
-    //TODO: Delete the user with id
-    return res.json({status: "pending"})
+     const id = Number(req.params.id);
+
+  const userIndex = users.findIndex(user => user.id === id);
+
+  if (userIndex === -1) {
+    return res.status(404).json({
+      message: "User not found"
+    });
+  }
+
+  users.splice(userIndex, 1);
+
+  fs.writeFile(
+    './MOCK_DATA.json',
+    JSON.stringify(users, null, 2),
+    (err) => {
+      if (err) {
+        return res.status(500).json({
+          message: "Error writing file"
+        });
+      }
+
+      return res.json({
+        message: "User deleted successfully"
+      });
+    }
+  );
 })
 
 app.post('/api/users',(req, res)=>{
