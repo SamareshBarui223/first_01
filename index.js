@@ -1,8 +1,12 @@
 const express = require('express')
+const fs = require('fs')
 const users = require('./MOCK_DATA.json')
 
 const app = express()
 const port = 8000
+
+//Middleware
+app.use(express.urlencoded({extended: false}))
 
 app.get("/users",(req, res)=>{
     const html = `
@@ -25,8 +29,6 @@ app
     const user = users.find((user) => user.id === id)
     return res.json(user)
 })
-
-
 .patch((req, res)=>{
     //TODO: Edit the user with id
     return res.json({status: "pending"})
@@ -38,8 +40,11 @@ app
 })
 
 app.post('/api/users',(req, res)=>{
-    //TODO: Create new user
-    return res.json({status: "pending"})
+    const body = req.body
+   users.push({...body, id: users.length +1})
+   fs.writeFile('./MOCK_DATA.json', JSON.stringify(users),(err, data)=>{
+    return res.json(users)
+   })
 })
 
 

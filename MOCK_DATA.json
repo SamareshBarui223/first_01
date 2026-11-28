@@ -7998,5 +7998,53 @@
         "email": "bmaithrr@wikia.com",
         "gender": "Female",
         "job_title": "Office Assistant IV"
+    },
+    {
+        "first_name": "Samaresh",
+        "last_name": "Barui",
+        "email": "sama@example.com",
+        "gender": "Male",
+        "job_title": "Software engg.",
+        "id": 1001
+    },
+    {
+        "first_name": "John",
+        "last_name": "Doe",
+        "email": "johnex@example.com",
+        "gender": "Male",
+        "job_title": "Web devlapor",
+        "id": 1002
+    },
+    {
+        "first_name": "Jone",
+        "last_name": "Doe",
+        "email": "johnex@example.com",
+        "gender": "Female",
+        "job_title": "Web devlapor",
+        "id": 1003
+    },
+    {
+        "first_name": "Joneex",
+        "last_name": "Doe",
+        "email": "johnex@example.com",
+        "gender": "Female",
+        "job_title": "Web devlapor",
+        "id": 1003
+    },
+    {
+        "first_name": "Joneex",
+        "last_name": "Doe",
+        "email": "johnex@example.com",
+        "gender": "Female",
+        "job_title": "Web devlapor",
+        "id": 1005
+    },
+    {
+        "first_name": "Joneex",
+        "last_name": "Doe",
+        "email": "johnex@example.com",
+        "gender": "Female",
+        "job_title": "Web devlapor",
+        "id": 1006
     }
 ]
