@@ -8,6 +8,7 @@ const port = 8000
 //Middleware
 app.use(express.urlencoded({extended: false}))
 
+
 app.get("/users",(req, res)=>{
     const html = `
     <ul>
@@ -20,6 +21,8 @@ app.get("/users",(req, res)=>{
 //Rest api
 
 app.get('/api/users',(req, res)=>{
+  res.setHeader("MyName", "Piyush Garg")
+  //Always add X to Custom Header
     return res.json(users)
 })
 app
